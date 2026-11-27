@@ -1,0 +1,11 @@
+quickbasket/node_modules/
+quickbasket/frontend/node_modules/
+quickbasket/backend/node_modules/
+quickbasket/frontend/.next/
+quickbasket/.env
+quickbasket/frontend/.env
+quickbasket/backend/.env
+quickbasket/**/node_modules/
+quickbasket/frontend/.next/
+quickbasket/**/*.tsbuildinfo
+quickbasket/**/.env
